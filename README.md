@@ -106,5 +106,4 @@ npm run server
 | PATCH | `/api/habits/:id/toggle` | Marcar/desmarcar completado |
 
 ## 👤 Autor
-
-Desarrollado como proyecto de gestión de hábitos saludables.
+Cristian Navarro Fernández.
