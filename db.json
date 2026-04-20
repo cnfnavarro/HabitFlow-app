@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "id": "c5bf5e97-31ab-448b-96e4-0f03c2d05d4e",
+      "name": "Cristian Navarro",
+      "email": "cnfnavarro@gmail.com",
+      "password": "$2b$10$oCcHokj2Z7dc87pIzq8hNOJdQ7sejbh.QDsIWerGuWYNJnRgj65aa",
+      "createdAt": "2026-04-20T09:37:26.998Z"
+    }
+  ],
+  "habits": [
+    {
+      "id": "9c75caaf-81ba-4747-ab5b-397fe34973ad",
+      "userId": "c5bf5e97-31ab-448b-96e4-0f03c2d05d4e",
+      "name": "Meditar ",
+      "description": "Al levantarme me gusta meditar 5 minutos antes de empezar el dia.",
+      "frequency": "diario",
+      "category": "mente",
+      "icon": "🧠",
+      "completedDates": [
+        "2026-04-20"
+      ],
+      "streak": 1,
+      "createdAt": "2026-04-20T09:38:01.967Z"
+    },
+    {
+      "id": "a7906a2b-d9c6-4d9e-b698-0bef8afd41aa",
+      "userId": "c5bf5e97-31ab-448b-96e4-0f03c2d05d4e",
+      "name": "Tomar cafe",
+      "description": "",
+      "frequency": "diario",
+      "category": "nutricion",
+      "icon": "💧",
+      "completedDates": [
+        "2026-04-20"
+      ],
+      "streak": 1,
+      "createdAt": "2026-04-20T09:54:14.160Z"
+    },
+    {
+      "id": "c18c7f3c-a603-47ae-a449-f8c08ebc300c",
+      "userId": "c5bf5e97-31ab-448b-96e4-0f03c2d05d4e",
+      "name": "Ir a entrenar",
+      "description": "",
+      "frequency": "diario",
+      "category": "deporte",
+      "icon": "🏃",
+      "completedDates": [
+        "2026-04-20"
+      ],
+      "streak": 1,
+      "createdAt": "2026-04-20T09:54:33.405Z"
+    },
+    {
+      "id": "7d063bf8-7a3d-4ae7-80b4-cacd7554abb9",
+      "userId": "c5bf5e97-31ab-448b-96e4-0f03c2d05d4e",
+      "name": "Preparar comida",
+      "description": "",
+      "frequency": "diario",
+      "category": "nutricion",
+      "icon": "🥗",
+      "completedDates": [],
+      "streak": 0,
+      "createdAt": "2026-04-20T09:54:56.322Z"
+    },
+    {
+      "id": "d92e2be8-a721-4005-9016-1820fb474250",
+      "userId": "c5bf5e97-31ab-448b-96e4-0f03c2d05d4e",
+      "name": "Almorzar",
+      "description": "",
+      "frequency": "diario",
+      "category": "nutricion",
+      "icon": "🥗",
+      "completedDates": [],
+      "streak": 0,
+      "createdAt": "2026-04-20T09:55:12.325Z"
+    },
+    {
+      "id": "35adb463-de12-4603-97fb-4ae9ea46c9af",
+      "userId": "c5bf5e97-31ab-448b-96e4-0f03c2d05d4e",
+      "name": "Dormir 8 horas",
+      "description": "",
+      "frequency": "diario",
+      "category": "salud",
+      "icon": "💤",
+      "completedDates": [],
+      "streak": 0,
+      "createdAt": "2026-04-20T09:55:23.547Z"
+    }
+  ]
+}
